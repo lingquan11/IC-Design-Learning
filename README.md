@@ -13,16 +13,16 @@ A structured learning journey from digital circuits to my own NPU: from digital 
 ## Learning Progress
 <!-- progress:start -->
 ```
-当前战役 I1 数字逻辑与 Verilog · 截止 2027-02-21
-  阅读 ░░░░░░░░░░░░░░░░░░░░   0%  0/6 项完成 · 已用 0h / 计划 13h
-  编程 ░░░░░░░░░░░░░░░░░░░░   0%  0/4 项完成 · 已用 0h / 计划 18h
-  动手 ░░░░░░░░░░░░░░░░░░░░   0%  0/3 项完成 · 已用 0h / 计划 3.5h
-整条路线 I1 → I5
-  ░░░░░░░░░░░░░░░░░░░░   0%  0/5 个战役完成
-当前阅读 I1-R01 Harris & Harris 第 1 章（可以提前读）
-当前编程任务 I1-P01 第一个自检模块 mux2（依赖 I1-H01、H02，寒假开始）
-当前动手任务 I1-H01 OSS CAD Suite + cocotb（可以提前做）
-最近学习 2026-11-25
+Current Campaign I1 Digital Logic and Verilog · deadline 2027-02-21
+  Reading ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · used 0h / planned 13h
+  Coding ░░░░░░░░░░░░░░░░░░░░   0%  0/4 items done · used 0h / planned 18h
+  Hands-on ░░░░░░░░░░░░░░░░░░░░   0%  0/3 items done · used 0h / planned 3.5h
+Full Route I1 → I5
+  ░░░░░░░░░░░░░░░░░░░░   0%  0/5 campaigns done
+Current Reading I1-R01 Harris & Harris Chapter 1 (can be read ahead)
+Current Coding Task I1-P01 first self-check module mux2 (depends on I1-H01, H02; starts in winter break)
+Current Hands-on Task I1-H01 OSS CAD Suite + cocotb (can be done ahead)
+Last Studied 2026-11-25
 ```
 <!-- progress:end -->
 
