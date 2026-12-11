@@ -1,6 +1,57 @@
+[English](#english) | [中文](#中文)
+
+---
+
+## English
+
 # IC-Design-Learning
 
-A structured learning journey from digital circuits to my own NPU. 从数字逻辑、片上总线到自己设计的 NPU：读主教材学理论、在线题库做练习，用开源工具亲手完成 RTL、验证和后端，每一步都有机器验收。
+A structured learning journey from digital circuits to my own NPU: from digital logic and on-chip buses to an NPU I design myself — read the main textbook for theory, do exercises in an online problem bank, and complete RTL, verification and backend work hands-on with open-source tools, every step machine-checked.
+
+## Learning Progress
+<!-- progress:start -->
+```
+当前战役 I1 数字逻辑与 Verilog · 截止 2027-02-21
+  阅读 ░░░░░░░░░░░░░░░░░░░░   0%  0/6 项完成 · 已用 0h / 计划 13h
+  编程 ░░░░░░░░░░░░░░░░░░░░   0%  0/4 项完成 · 已用 0h / 计划 18h
+  动手 ░░░░░░░░░░░░░░░░░░░░   0%  0/3 项完成 · 已用 0h / 计划 3.5h
+整条路线 I1 → I5
+  ░░░░░░░░░░░░░░░░░░░░   0%  0/5 个战役完成
+当前阅读 I1-R01 Harris & Harris 第 1 章（可以提前读）
+当前编程任务 I1-P01 第一个自检模块 mux2（依赖 I1-H01、H02，寒假开始）
+当前动手任务 I1-H01 OSS CAD Suite + cocotb（可以提前做）
+最近学习 2026-11-25
+```
+<!-- progress:end -->
+
+## How I Start Learning
+| I want to | How |
+|---|---|
+| Learn theory (main line) + do exercises (side line, optional) | Read the current chapter of Harris & Harris (no AI conversation, no assessment); do the companion exercises on HDLBits; after reading / finishing, tell Muse "read <R id>" / "done <S id>" |
+| Write code (RTL, testbench) | GPT: "start coding" … "end" (archived automatically at the end) |
+| Set up the environment, run simulation / synthesis / backend | Muse: "prepare the environment" or "do <H task id>" |
+| See the whole route | [ROADMAP](start/ROADMAP.md): I1 digital logic → I2 buses and clock-domain crossing → I3 NPU design → I4 UVM verification → I5 backend and demo |
+
+## Learning Process
+[journey/](journey/README.md): timeline, coding log, hands-on and reading logs, notes.
+
+## Learning Outcomes
+<!-- results:start -->
+| # | What I did | Conclusion | Where |
+|---|---|---|---|
+| E1 | 1×4 systolic array row (Verilog, written by AI, spec by me) | 4 directed test cases passed; Yosys generic synthesis: 1859 cells, 227 flip-flops | [systolic-mac-1x4](https://github.com/lingquan11/systolic-mac-1x4) |
+| E2 | 2×2 output-stationary array, full SKY130 backend flow (executed by AI) | GDS produced, DRC 0 violations, LVS matched; post-routing setup −0.25 ns (10 ns target) not converged | [systolic2x2-asic-backend](https://github.com/lingquan11/systolic2x2-asic-backend) |
+<!-- results:end -->
+
+See [results/](results/README.md) for details. Related repositories: [cpp-matmul-performance](https://github.com/lingquan11/cpp-matmul-performance) (CPU matrix multiplication) · [AI-Infra-Learning](https://github.com/lingquan11/AI-Infra-Learning) (CUDA route) · Workflow: [learning-workflow](https://github.com/lingquan11/learning-workflow) (the rules, prompts and progress scripts shared by the three repositories)
+
+---
+
+## 中文
+
+# IC-Design-Learning
+
+从数字电路一路学到我自己的 NPU：从数字逻辑、片上总线到自己设计的 NPU：读主教材学理论、在线题库做练习，用开源工具亲手完成 RTL、验证和后端，每一步都有机器验收。
 
 ## 学习进度
 <!-- progress:start -->
