@@ -8,44 +8,44 @@
 
 # IC-Design-Learning
 
-A structured learning journey from digital circuits to my own NPU: from digital logic and on-chip buses to an NPU I design myself — read the main textbook for theory, do exercises in an online problem bank, and complete RTL, verification and backend work hands-on with open-source tools, every step machine-checked.
+From digital logic and on-chip buses to a custom INT8 NPU built with open-source EDA tools: I study each topic from a single primary textbook, practice on online problem sets, and complete the RTL, verification, and physical-design flows myself, with automated checks at every step.
 
 ## Learning Progress
 <!-- progress:start -->
 ```
-Current Campaign I1 Digital Logic and Verilog · deadline 2027-02-21
-  Reading ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · used 0h / planned 13h
-  Coding ░░░░░░░░░░░░░░░░░░░░   0%  0/4 items done · used 0h / planned 18h
-  Hands-on ░░░░░░░░░░░░░░░░░░░░   0%  0/3 items done · used 0h / planned 3.5h
-Full Route I1 → I5
+Current Campaign: I1 Digital Logic and Verilog · deadline 2027-02-21
+  Reading  ░░░░░░░░░░░░░░░░░░░░   0%  0/6 items done · 0h logged / 13h planned
+  Coding   ░░░░░░░░░░░░░░░░░░░░   0%  0/4 items done · 0h logged / 18h planned
+  Hands-on ░░░░░░░░░░░░░░░░░░░░   0%  0/3 items done · 0h logged / 3.5h planned
+Full Route: I1 → I5
   ░░░░░░░░░░░░░░░░░░░░   0%  0/5 campaigns done
-Current Reading I1-R01 Harris & Harris Chapter 1 (can be read ahead)
-Current Coding Task I1-P01 first self-check module mux2 (depends on I1-H01, H02; starts in winter break)
-Current Hands-on Task I1-H01 OSS CAD Suite + cocotb (can be done ahead)
-Last Studied 2026-11-25
+Current Reading: I1-R01 Harris & Harris Chapter 1 (can start early)
+Current Coding Task: I1-P01 First self-checking module mux2 (depends on I1-H01, H02; starts over winter break)
+Current Hands-on Task: I1-H01 OSS CAD Suite + cocotb (can start early)
+Last Studied: 2026-11-25
 ```
 <!-- progress:end -->
 
-## How I Start Learning
-| I want to | How |
+## How I Study
+| Goal | Workflow |
 |---|---|
-| Learn theory (main line) + do exercises (side line, optional) | Read the current chapter of Harris & Harris (no AI conversation, no assessment); do the companion exercises on HDLBits; after reading / finishing, tell Muse "read <R id>" / "done <S id>" |
-| Write code (RTL, testbench) | GPT: "start coding" … "end" (archived automatically at the end) |
-| Set up the environment, run simulation / synthesis / backend | Muse: "prepare the environment" or "do <H task id>" |
-| See the whole route | [ROADMAP](start/ROADMAP.md): I1 digital logic → I2 buses and clock-domain crossing → I3 NPU design → I4 UVM verification → I5 backend and demo |
+| Study theory (core track) + exercises (optional) | Read the current chapter of Harris & Harris on my own (no AI chat, ungraded); work through the matching exercises on HDLBits; tell Muse `"读完 <R id>"` (finished reading) or `"做完 <S id>"` (finished exercise) |
+| Write `[me]` code (RTL, testbenches) | Tell GPT `"开始写代码"` (`"start coding"`) … `"结束"` (`"end"`), auto-archived at session end |
+| Set up tools or run simulation / synthesis / backend | Tell Muse `"准备环境"` (`"prepare the environment"`) or `"做 <H task id>"` (`"do <H task id>"`) |
+| View the full roadmap | [ROADMAP](start/ROADMAP.md): I1 digital logic → I2 buses and CDC → I3 NPU design → I4 UVM verification → I5 backend and FPGA demo |
 
-## Learning Process
-[journey/](journey/README.md): timeline, coding log, hands-on and reading logs, notes.
+## Study Log
+[journey/](journey/README.md): milestone timeline, coding log, hands-on and reading logs, and notes.
 
-## Learning Outcomes
+## Results
 <!-- results:start -->
-| # | What I did | Conclusion | Where |
+| # | What I Built | Result | Repository |
 |---|---|---|---|
-| E1 | 1×4 systolic array row (Verilog, written by AI, spec by me) | 4 directed test cases passed; Yosys generic synthesis: 1859 cells, 227 flip-flops | [systolic-mac-1x4](https://github.com/lingquan11/systolic-mac-1x4) |
-| E2 | 2×2 output-stationary array, full SKY130 backend flow (executed by AI) | GDS produced, DRC 0 violations, LVS matched; post-routing setup −0.25 ns (10 ns target) not converged | [systolic2x2-asic-backend](https://github.com/lingquan11/systolic2x2-asic-backend) |
+| E1 | 1×4 systolic array row (AI-written Verilog from my spec) | 4 directed test cases passed; Yosys generic synthesis: 1859 cells, 227 flip-flops | [systolic-mac-1x4](https://github.com/lingquan11/systolic-mac-1x4) |
+| E2 | 2×2 output-stationary array, full SKY130 backend flow (AI-executed) | GDS generated, 0 DRC violations, LVS clean; post-route setup slack −0.25 ns at 10 ns target (timing not closed) | [systolic2x2-asic-backend](https://github.com/lingquan11/systolic2x2-asic-backend) |
 <!-- results:end -->
 
-See [results/](results/README.md) for details. Related repositories: [cpp-matmul-performance](https://github.com/lingquan11/cpp-matmul-performance) (CPU matrix multiplication) · [AI-Infra-Learning](https://github.com/lingquan11/AI-Infra-Learning) (CUDA route) · Workflow: [learning-workflow](https://github.com/lingquan11/learning-workflow) (the rules, prompts and progress scripts shared by the three repositories)
+See [results/](results/README.md) for details (E1 and E2 are pre-campaign baselines that I will rebuild by hand in I3 and I5). Related repositories: [cpp-matmul-performance](https://github.com/lingquan11/cpp-matmul-performance) (CPU matrix multiplication) · [AI-Infra-Learning](https://github.com/lingquan11/AI-Infra-Learning) (CUDA track) · Workflow: [learning-workflow](https://github.com/lingquan11/learning-workflow) (shared rules, prompts, and progress checker)
 
 ---
 
